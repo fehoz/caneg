@@ -1,6 +1,6 @@
 # caneg
 
-This repository holds caneg, a dependency-free TypeScript helper that makes toc build on Markdown files predictable.
+With a default limit of 5603 findings, caneg is a command line tool to generate a table of contents for Markdown files, written in TypeScript.
 
 caneg: compact md utility for toc build (typescript)
 
